@@ -1,0 +1,26 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.sln
+*.slnx
+*.suo
+*.xcodeproj
+*.xcworkspace
+.vs/
+.vscode/
+
+# Compiled objects
+*.obj
+*.pdb
+*.idb
+*.opendb
+*.opensdf
+*.sdf
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

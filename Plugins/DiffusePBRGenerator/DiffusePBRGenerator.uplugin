@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 2,
+	"VersionName": "2.3.0",
+	"FriendlyName": "Diffuse PBR Generator",
+	"Description": "Generate Normal, Roughness, and AO from diffuse. Mesh macro normals for anatomy plus diffuse micro-detail for skin pores.",
+	"Category": "Editor",
+	"CreatedBy": "Oblivio Team",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "DiffusePBRGeneratorEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Linux"
+			]
+		}
+	]
+}

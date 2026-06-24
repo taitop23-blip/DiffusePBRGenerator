@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "Editor",
+	"Description": "Development host project for the Diffuse PBR Generator plugin (UE 5.1-5.8).",
+	"Modules": [
+		{
+			"Name": "DiffusePBRGeneratorDevHost",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "DiffusePBRGenerator",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		}
+	]
+}
